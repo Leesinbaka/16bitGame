@@ -1,0 +1,214 @@
+{
+  "version": 1,
+  "sprites": [
+    {
+      "id": "dummy",
+      "file": "dummy.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "player_mage",
+      "file": "player_mage.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1,
+      "hideWeapon": true
+    },
+    {
+      "id": "player_mage_adv",
+      "file": "player_mage_adv.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1,
+      "hideWeapon": true
+    },
+    {
+      "id": "player_swordsman",
+      "file": "player_swordsman.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1,
+      "hideWeapon": true
+    },
+    {
+      "id": "player_swordsman_adv",
+      "file": "player_swordsman_adv.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1,
+      "hideWeapon": true
+    },
+    {
+      "id": "shroom",
+      "file": "shroom.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "shroomKing",
+      "file": "shroomKing.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "shroomScout",
+      "file": "shroomScout.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "shroomSham",
+      "file": "shroomSham.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "shroomWar",
+      "file": "shroomWar.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinGrunt",
+      "file": "goblinGrunt.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinAlch",
+      "file": "goblinAlch.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinArcher",
+      "file": "goblinArcher.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinBerserk",
+      "file": "goblinBerserk.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinBomber",
+      "file": "goblinBomber.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "mimic",
+      "file": "mimic.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinSham",
+      "file": "goblinSham.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinKing",
+      "file": "goblinKing.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinShield",
+      "file": "goblinShield.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinSlinger",
+      "file": "goblinSlinger.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "goblinThief",
+      "file": "goblinThief.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "mushMom",
+      "file": "mushMom.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "ally_shroom_soldier",
+      "file": "ally_shroom_soldier.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "ally_shroom_mage",
+      "file": "ally_shroom_mage.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "player_bowman",
+      "file": "player_bowman.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1,
+      "hideWeapon": true
+    },
+    {
+      "id": "npc_shop",
+      "file": "npc_shop.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "npc_job",
+      "file": "npc_job.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "npc_heal",
+      "file": "npc_heal.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1
+    },
+    {
+      "id": "player_bowman_adv",
+      "file": "player_bowman_adv.png",
+      "smooth": false,
+      "flipX": false,
+      "scale": 1,
+      "hideWeapon": true
+    }
+  ]
+}
